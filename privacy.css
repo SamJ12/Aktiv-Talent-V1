@@ -1,0 +1,43 @@
+.at-privacy{--at-ink:#0f1b2d;--at-teal:#08605c;box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(34rem,calc(100% - 1.5rem));max-height:calc(100% - 1.5rem);max-height:calc(100dvh - 1.5rem);overflow:auto;border:1px solid #dfe6ee;border-radius:20px;padding:clamp(16px,4vw,27px);background:#fff;color:var(--at-ink);box-shadow:0 12px 64px #0b16284d;font:400 15px/1.48 Inter,system-ui,sans-serif}
+.at-privacy *, .at-privacy *::before,.at-privacy *::after{box-sizing:border-box}
+.at-privacy::backdrop{background:#0b1628a6}
+html:has(.at-privacy[open]){overflow:hidden}
+.at-privacy h2{margin:0 0 .45rem;padding-inline-end:2.5rem;font:700 clamp(21px,5vw,27px)/1.16 "Space Grotesk",Inter,system-ui,sans-serif}
+.at-privacy p{margin:0;color:#46576d}
+.at-privacy-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:3px 12px;margin-top:12px;padding-top:10px;border-top:1px solid #e5e9f0}
+.at-privacy-row label,.at-privacy-row strong{font-weight:700}
+.at-privacy-row label{cursor:pointer}
+.at-privacy-row small{color:var(--at-teal);font-weight:700}
+.at-privacy-row p{grid-column:1/-1;font-size:.88rem}
+.at-privacy-row input{appearance:none;display:inline-grid;align-items:center;width:42px;height:26px;margin:0;padding:3px;background:#627187;border:1px solid transparent;border-radius:99px;cursor:pointer}
+.at-privacy-row input::before{content:"";width:18px;height:18px;background:white;border-radius:50%}
+.at-privacy-row input:checked{background:var(--at-teal);justify-items:end}
+.at-privacy-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:15px}
+.at-privacy-actions button,.at-privacy-close{font:650 .9rem/1.25 Inter,system-ui,sans-serif;color:var(--at-ink);border:1px solid #738398;background:#fff;border-radius:9px;min-height:44px;cursor:pointer;padding:7px}
+.at-privacy-actions button:hover,.at-privacy-close:hover{background:#e7f4f2}
+.at-privacy-actions button[data-choice=save]{grid-column:1/-1;background:var(--at-teal);color:white;border-color:var(--at-teal)}
+.at-privacy-actions button[data-choice=save]:hover{background:#064c48}
+.at-privacy-close{position:absolute;inset-block-start:10px;inset-inline-end:10px;border:0;min-width:44px;font-size:23px}
+.at-privacy-links{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:6px}
+.at-privacy-links a{color:var(--at-teal);font-size:.84rem;padding-block:4px;text-underline-offset:.14em}
+.at-privacy :focus-visible,[data-open-privacy]:focus-visible{outline:2px solid #08786d;outline-offset:2px}
+footer [data-open-privacy],a[data-open-privacy]{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:start;text-decoration:underline;text-underline-offset:.16em}
+footer [data-open-privacy]:hover{color:white}
+@media(max-height:520px){.at-privacy{padding-block:14px}.at-privacy-row{margin-top:7px;padding-top:6px}}
+.at-legal{margin:0;color:#0f1b2d;background:#f4f6f9;font:16px/1.65 Inter,system-ui,sans-serif}
+.at-legal-header,.at-legal-footer{box-sizing:border-box;padding:16px max(20px,calc((100% - 810px)/2));background:#0b1628;color:#d4deeb;display:flex;align-items:center;justify-content:space-between;gap:12px 22px;flex-wrap:wrap}
+.at-legal-header a,.at-legal-footer a{color:#d8ecea;text-underline-offset:.2em}
+.at-legal-header .at-legal-brand{font-size:1.35rem;font-weight:750;color:#fff;text-decoration:none}
+.at-legal-brand span{color:#5fd3c9}
+.at-legal main{max-width:850px;box-sizing:border-box;margin:26px auto;padding:clamp(20px,5vw,36px);background:#fff;border:1px solid #e5e9f0;border-radius:20px;overflow-wrap:anywhere}
+.at-legal h1{font-size:clamp(28px,6vw,48px);line-height:1.1;margin:0 0 24px}
+.at-legal main h2{font-size:clamp(18px,4vw,23px);line-height:1.25;margin:1.4em 0 .4em}
+.at-legal main p{margin:0 0 .9rem}
+.at-legal main a,.at-legal-inline{color:#08605c;text-decoration:underline;text-underline-offset:.2em}
+.at-legal-inline{border:0;background:none;padding:0;cursor:pointer;font:inherit}
+.at-legal-footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+@media(max-width:890px){.at-legal main{margin:16px 12px}}
+
+footer .f-bottom [data-open-privacy]{color:#cbd5e1}
+footer .f-bottom [data-open-privacy]:hover{color:#fff}
+.at-static-portal{color:#34445c;background:#eef4f7;border:1px solid #d5e0e9;border-radius:10px;padding:12px 14px;margin-bottom:16px}
